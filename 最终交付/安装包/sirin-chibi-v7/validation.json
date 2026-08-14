@@ -1,0 +1,1108 @@
+{
+  "ok": true,
+  "format": "Codex pet spriteVersionNumber 2",
+  "displayName": "西琳·Q版·最终版",
+  "atlas": "最终交付\\安装包\\sirin-chibi-v7\\spritesheet.png",
+  "size": [
+    1536,
+    2288
+  ],
+  "cell": [
+    192,
+    208
+  ],
+  "rows": 11,
+  "columns": 8,
+  "waveSourceIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "jumpSourceIndices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "opaqueChromaKeyPixels": 0,
+  "greenDominantPixels": 0,
+  "removedLowAlphaChromaPixels": 2704,
+  "runtimeAnimationRepeatCount": 3,
+  "runtimeIdleDurationMultiplier": 6,
+  "errors": [],
+  "warnings": [],
+  "records": [
+    {
+      "row": 0,
+      "state": "idle",
+      "requiredFrames": 6,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "durationsMs": [
+        280,
+        110,
+        110,
+        140,
+        140,
+        320
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\idle\\00.png",
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\idle\\01.png",
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\idle\\02.png",
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\idle\\03.png",
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\idle\\04.png",
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\idle\\05.png",
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "state": "running-right",
+      "requiredFrames": 8,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-right\\00.png",
+          "bbox": [
+            22,
+            5,
+            173,
+            198
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-right\\01.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            201
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-right\\02.png",
+          "bbox": [
+            18,
+            8,
+            166,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-right\\03.png",
+          "bbox": [
+            18,
+            10,
+            165,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-right\\04.png",
+          "bbox": [
+            18,
+            9,
+            166,
+            202
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-right\\05.png",
+          "bbox": [
+            20,
+            5,
+            169,
+            199
+          ]
+        },
+        {
+          "runtimeIndex": 6,
+          "sourceIndex": 6,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-right\\06.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            202
+          ]
+        },
+        {
+          "runtimeIndex": 7,
+          "sourceIndex": 7,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-right\\07.png",
+          "bbox": [
+            19,
+            11,
+            173,
+            202
+          ]
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "state": "running-left",
+      "requiredFrames": 8,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-left\\00.png",
+          "bbox": [
+            22,
+            5,
+            173,
+            199
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-left\\01.png",
+          "bbox": [
+            24,
+            8,
+            173,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-left\\02.png",
+          "bbox": [
+            30,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-left\\03.png",
+          "bbox": [
+            30,
+            5,
+            173,
+            202
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-left\\04.png",
+          "bbox": [
+            18,
+            5,
+            173,
+            196
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-left\\05.png",
+          "bbox": [
+            27,
+            8,
+            173,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 6,
+          "sourceIndex": 6,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-left\\06.png",
+          "bbox": [
+            30,
+            8,
+            173,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 7,
+          "sourceIndex": 7,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-left\\07.png",
+          "bbox": [
+            23,
+            5,
+            172,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "state": "waving",
+      "requiredFrames": 4,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "durationsMs": [
+        140,
+        140,
+        140,
+        280
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waving\\00.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waving\\01.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waving\\02.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waving\\03.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "state": "jumping",
+      "requiredFrames": 5,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "durationsMs": [
+        140,
+        140,
+        140,
+        140,
+        280
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\jumping\\00.png",
+          "bbox": [
+            15,
+            39,
+            174,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\jumping\\01.png",
+          "bbox": [
+            21,
+            15,
+            162,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\jumping\\02.png",
+          "bbox": [
+            17,
+            5,
+            171,
+            147
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\jumping\\03.png",
+          "bbox": [
+            15,
+            14,
+            176,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\jumping\\04.png",
+          "bbox": [
+            15,
+            32,
+            176,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "state": "failed",
+      "requiredFrames": 8,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "durationsMs": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        240
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\failed\\00.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\failed\\01.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\failed\\02.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\failed\\03.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\failed\\04.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\failed\\05.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 6,
+          "sourceIndex": 6,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\failed\\06.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 7,
+          "sourceIndex": 7,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\failed\\07.png",
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "state": "waiting",
+      "requiredFrames": 6,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        260
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waiting\\00.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waiting\\01.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waiting\\02.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waiting\\03.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waiting\\04.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\waiting\\05.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "state": "running-task",
+      "requiredFrames": 6,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "durationsMs": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-task\\00.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-task\\01.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-task\\02.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-task\\03.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-task\\04.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\running-task\\05.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "state": "review",
+      "requiredFrames": 6,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "durationsMs": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        280
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\review\\00.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\review\\01.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\review\\02.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\review\\03.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\review\\04.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\review\\05.png",
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "state": "look-row-9",
+      "requiredFrames": 8,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "durationsMs": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-9\\00.png",
+          "bbox": [
+            40,
+            13,
+            152,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-9\\01.png",
+          "bbox": [
+            42,
+            14,
+            149,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-9\\02.png",
+          "bbox": [
+            44,
+            16,
+            149,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-9\\03.png",
+          "bbox": [
+            44,
+            17,
+            148,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-9\\04.png",
+          "bbox": [
+            46,
+            12,
+            146,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-9\\05.png",
+          "bbox": [
+            48,
+            14,
+            145,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 6,
+          "sourceIndex": 6,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-9\\06.png",
+          "bbox": [
+            48,
+            14,
+            143,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 7,
+          "sourceIndex": 7,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-9\\07.png",
+          "bbox": [
+            50,
+            15,
+            143,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "state": "look-row-10",
+      "requiredFrames": 8,
+      "sourceIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "durationsMs": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140
+      ],
+      "frames": [
+        {
+          "runtimeIndex": 0,
+          "sourceIndex": 0,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-10\\00.png",
+          "bbox": [
+            40,
+            13,
+            153,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 1,
+          "sourceIndex": 1,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-10\\01.png",
+          "bbox": [
+            44,
+            17,
+            148,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 2,
+          "sourceIndex": 2,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-10\\02.png",
+          "bbox": [
+            45,
+            18,
+            147,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 3,
+          "sourceIndex": 3,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-10\\03.png",
+          "bbox": [
+            46,
+            17,
+            146,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 4,
+          "sourceIndex": 4,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-10\\04.png",
+          "bbox": [
+            47,
+            17,
+            145,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 5,
+          "sourceIndex": 5,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-10\\05.png",
+          "bbox": [
+            46,
+            17,
+            145,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 6,
+          "sourceIndex": 6,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-10\\06.png",
+          "bbox": [
+            46,
+            16,
+            147,
+            203
+          ]
+        },
+        {
+          "runtimeIndex": 7,
+          "sourceIndex": 7,
+          "source": "runs\\v7-final-crisp-blink\\sirin-chibi\\frames\\look-row-10\\07.png",
+          "bbox": [
+            46,
+            15,
+            147,
+            203
+          ]
+        }
+      ]
+    }
+  ]
+}

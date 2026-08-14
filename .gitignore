@@ -1,0 +1,17 @@
+# 只发布最终 v7；原始视频、生成过程、测试图和历史版本留在本地。
+/*
+!/.gitignore
+!/README.md
+!/最终交付/
+/最终交付/*
+!/最终交付/安装包/
+/最终交付/安装包/*
+!/最终交付/安装包/sirin-chibi-v7/
+!/最终交付/安装包/sirin-chibi-v7.zip
+/最终交付/安装包/sirin-chibi-v7/*
+!/最终交付/安装包/sirin-chibi-v7/pet.json
+!/最终交付/安装包/sirin-chibi-v7/spritesheet.png
+!/最终交付/安装包/sirin-chibi-v7/validation.json
+!/最终交付/安装包/sirin-chibi-v7/逐帧验收总览.png
+!/最终交付/安装包/sirin-chibi-v7/运行时GIF预览/
+!/最终交付/安装包/sirin-chibi-v7/运行时GIF预览/*.gif
